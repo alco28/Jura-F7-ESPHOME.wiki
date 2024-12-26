@@ -7,9 +7,9 @@ This repository provides tools and configurations to integrate Jura coffee machi
 - [Hardware installation](./hardware)
 - [Installation](./Installation)
 - [Configuration](./Configuration.md)
-- [Usage](./Usage.md)
-- [Troubleshooting](./Troubleshooting.md)
-- [Contributing](./Contributing.md)
+- [Usage](./Usage)
+- [Troubleshooting](./Troubleshooting)
+- [Contributing](./Contributing)
 
 ### **Quick setup links:**
 
@@ -18,6 +18,8 @@ This repository provides tools and configurations to integrate Jura coffee machi
 - [Custom Component Documentation](./Custom-Component)
 
 ---
+
+``DISCLAIMER: By proceeding with the actions described below, you agree to assume full risk. The author of this documentation hereby expressly disclaims any liability for damage, loss of data, or other problems that may arise as a result of following these instructions. These actions may also void the product's manufacturer's warranty.``
 
 ## **Setup Guide**
 
@@ -30,7 +32,7 @@ This repository provides tools and configurations to integrate Jura coffee machi
 ### **Steps**
 
 1. **Prepare the Hardware**:
-   - Connect your Jura machine to the ESP8266 via UART,look at the [Hardware installation](./hardware.md) page for more details
+   - Connect your Jura machine to the ESP8266 via UART,look at the [Hardware installation](./hardware) page for more details
    - Ensure GPIO pins `D1` and `D2` are connected for TX and RX, respectively.
 
 2. **Install ESPHome**:
