@@ -4,11 +4,12 @@
 
 This repository provides tools and configurations to integrate Jura coffee machines, especially the Impreza F-series with ESPHome for smart home automation. By leveraging custom components and ESPHome YAML configurations, you can monitor and control your coffee machine seamlessly.
 
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Usage](Usage.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Contributing](Contributing.md)
+- [Hardware installation](./hardware.md)
+- [Installation](/Installation.md)
+- [Configuration](/Configuration.md)
+- [Usage](/Usage.md)
+- [Troubleshooting](/Troubleshooting.md)
+- [Contributing](/Contributing.md)
 
 ### **Quick setup links:**
 
@@ -29,7 +30,7 @@ This repository provides tools and configurations to integrate Jura coffee machi
 ### **Steps**
 
 1. **Prepare the Hardware**:
-   - Connect your Jura machine to the ESP8266 via UART.
+   - Connect your Jura machine to the ESP8266 via UART,look at the [Hardware installation](./hardware.md) page for more details
    - Ensure GPIO pins `D1` and `D2` are connected for TX and RX, respectively.
 
 2. **Install ESPHome**:
